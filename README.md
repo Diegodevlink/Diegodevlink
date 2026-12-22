@@ -1,7 +1,7 @@
 <h1 align="center">Olá, eu sou o Diego 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2F81F7&center=true&vCenter=true&width=500&lines=Estudante+de+ADS+no+IFTM;Rumo+%C3%A0+engenharia+de+IA;Aprendendo+todos+os+dias" alt="Estudante de ADS no IFTM, rumo à engenharia de IA" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2F81F7&center=true&vCenter=true&width=500&lines=Estudante+de+ADS+no+IFTM;Rumo+%C3%A0+engenharia+de+IA;Aprendendo+todos+os+dias" alt="Estudante de ADS no IFTM, rumo à Engenharia de IA" />
 </p>
 
 <p align="center">
@@ -13,11 +13,16 @@
 
 <img src="foto-diego.png" align="right" width="220" alt="Foto do Diego" />
 
+Bem-vindos ao meu perfil! Meu nome é Diego Sousa Rosa e sou apaixonado por tecnologia desde os cinco anos, quando tive meu primeiro contato com os videogames. Essa curiosidade me acompanhou ao longo da vida e se transformou em vontade de me aperfeiçoar na área.
+
+Hoje estou em transição de carreira e faço do estudo contínuo o meu caminho. Vou manter este perfil atualizado com o que ando construindo, porque meu compromisso é ir dormir a cada dia sabendo um pouco mais do que no dia anterior.
+
 - 📍 Uberaba/MG
 - 🎓 Análise e Desenvolvimento de Sistemas no IFTM Uberaba
-- 💻 Curso Fullstack
+- 💻 Curso Fullstack 
+- 🐍 Cursando Python
 - 🔄 Em transição da saúde pública para a tecnologia
-- 🎯 Objetivo: trabalhar como engenheiro de IA
+- 🎯 Objetivo: Trabalhar como pesquisador/Engenheiro de IA
 
 ## 🛠️ Tecnologias que pratico
 
@@ -29,7 +34,7 @@
 
 ## 📂 Projetos
 
-| Projeto | Tecnologia |
+| Alguns Projetinhos | Tecnologia |
 |---|---|
 | [Portal de Notícias](https://github.com/Diegodevlink/Projeto-Portal-de-Not-cias-Fullstack) | HTML |
 | [Receita Fullstack](https://github.com/Diegodevlink/Projeto-Receita-FullStack) | HTML |
@@ -42,3 +47,4 @@
 - 🤖 Chatbot de atendimento no WhatsApp com n8n, em equipe
 - 🚗 ManuAuto: protótipo de app para ajudar mulheres com pequenos problemas no veículo
 - 🔭 Site em formato de revista sobre astronomia e tecnologia
+- 🛠️ Automatizando tarefas simples 
