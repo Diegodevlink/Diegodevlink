@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/diego-sousa-894671387/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <br /><br />
-  📧 diegoplanoaudi@gmail.com
+  📧 diegosousarosaiftm@gmail.com
 </p>
 ## 🚀 Um pouco sobre mim
 
