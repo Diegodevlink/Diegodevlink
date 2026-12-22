@@ -1,10 +1,11 @@
 <h1 align="center">Olá, eu sou o Diego 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2F81F7&center=true&vCenter=true&width=500&lines=Estudante+de+ADS+no+IFTM;Rumo+%C3%A0+engenharia+de+IA;Aprendendo+todos+os+dias" alt="Estudante de ADS no IFTM, rumo à Engenharia de IA" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2F81F7&center=true&vCenter=true&width=500&lines=Estudante+de+ADS+no+IFTM;Cursando+Python+%F0%9F%90%8D;Rumo+%C3%A0+engenharia+de+IA;Aprendendo+todos+os+dias" alt="Estudante de ADS no IFTM, rumo à Engenharia de IA" />
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" />
   <a href="https://www.linkedin.com/in/diego-sousa-894671387/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="mailto:diegoplanoaudi@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
 </p>
@@ -13,21 +14,21 @@
 
 <img src="foto-diego.png" align="right" width="220" alt="Foto do Diego" />
 
-Bem-vindos ao meu perfil! Meu nome é Diego Sousa Rosa e sou apaixonado por tecnologia desde muito pequeno, quando tive meu primeiro contato com os videogames. Essa curiosidade me acompanhou ao longo da vida e se transformou em vontade de me aperfeiçoar na área nos ultimos anos.
+Bem-vindos ao meu perfil! Meu nome é Diego Sousa Rosa e sou apaixonado por tecnologia desde muito pequeno, quando tive meu primeiro contato com os videogames. Essa curiosidade me acompanhou ao longo da vida e se transformou em vontade de me aperfeiçoar na área nos últimos anos.
 
-Hoje estou em transição de carreira e estudo contínuamente dentro e fora do campus. Vou manter este perfil sempre atualizado com o que ando construindo, porque meu compromisso é ir dormir a cada dia sabendo um pouco mais do que no dia anterior.
+Hoje estou em transição de carreira e estudo continuamente dentro e fora do campus. Vou manter este perfil sempre atualizado com o que ando construindo, porque meu compromisso é ir dormir a cada dia sabendo um pouco mais do que no dia anterior.
 
 - 📍 Uberaba/MG
 - 🎓 Análise e Desenvolvimento de Sistemas no IFTM Uberaba
 - 💻 Curso Fullstack 
-- 🐍 Cursando Python
+- 🐍 **Cursando Python**
 - 🔄 Em transição da saúde pública para a tecnologia
 - 🎯 Objetivo: Trabalhar como pesquisador/Engenheiro de IA
 
-## 🛠️ Tecnologias que pratico
+## 🐍 Tecnologias que pratico
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,c,git,github,figma" alt="HTML, CSS, JavaScript, C, Git, GitHub e Figma" />
+  <img src="https://skillicons.dev/icons?i=py,html,css,js,c,git,github,figma" alt="Python, HTML, CSS, JavaScript, C, Git, GitHub e Figma" />
 </p>
 
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
