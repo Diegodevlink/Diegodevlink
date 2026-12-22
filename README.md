@@ -5,11 +5,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" />
   <a href="https://www.linkedin.com/in/diego-sousa-894671387/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="mailto:diegoplanoaudi@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
+  <br /><br />
+  📧 diegoplanoaudi@gmail.com
 </p>
-
 ## 🚀 Um pouco sobre mim
 
 <img src="foto-diego.png" align="right" width="220" alt="Foto do Diego" />
