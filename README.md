@@ -5,17 +5,17 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/diego-rosa-894671387"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/diego-sousa-894671387/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="mailto:diegoplanoaudi@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
 </p>
 
-## 🚀 Sobre mim
+## 🚀 Um pouco sobre mim
 
 <img src="foto-diego.png" align="right" width="220" alt="Foto do Diego" />
 
-Bem-vindos ao meu perfil! Meu nome é Diego Sousa Rosa e sou apaixonado por tecnologia desde os cinco anos, quando tive meu primeiro contato com os videogames. Essa curiosidade me acompanhou ao longo da vida e se transformou em vontade de me aperfeiçoar na área.
+Bem-vindos ao meu perfil! Meu nome é Diego Sousa Rosa e sou apaixonado por tecnologia desde muito pequeno, quando tive meu primeiro contato com os videogames. Essa curiosidade me acompanhou ao longo da vida e se transformou em vontade de me aperfeiçoar na área nos ultimos anos.
 
-Hoje estou em transição de carreira e faço do estudo contínuo o meu caminho. Vou manter este perfil atualizado com o que ando construindo, porque meu compromisso é ir dormir a cada dia sabendo um pouco mais do que no dia anterior.
+Hoje estou em transição de carreira e estudo contínuamente dentro e fora do campus. Vou manter este perfil sempre atualizado com o que ando construindo, porque meu compromisso é ir dormir a cada dia sabendo um pouco mais do que no dia anterior.
 
 - 📍 Uberaba/MG
 - 🎓 Análise e Desenvolvimento de Sistemas no IFTM Uberaba
